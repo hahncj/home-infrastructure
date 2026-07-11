@@ -1,0 +1,8 @@
+---
+- name: Bootstrap home cloud hosts
+  hosts: all
+  become: true
+  tasks:
+    - name: Placeholder
+      ansible.builtin.debug:
+        msg: "Add OS-specific bootstrap tasks after the target operating system is selected."

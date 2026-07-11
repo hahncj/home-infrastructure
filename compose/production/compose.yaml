@@ -1,0 +1,14 @@
+name: homecloud-production
+
+services:
+  # Add stable household services here.
+  # Each service must document:
+  # - persistent storage
+  # - backup policy
+  # - health check
+  # - network exposure
+  # - secrets source
+
+networks:
+  internal:
+    driver: bridge

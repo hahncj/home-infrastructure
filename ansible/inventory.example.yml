@@ -1,0 +1,8 @@
+all:
+  hosts:
+    mini-pc-01:
+      ansible_host: 192.168.1.20
+      ansible_user: change-me
+    raspberry-pi-01:
+      ansible_host: 192.168.1.21
+      ansible_user: change-me
